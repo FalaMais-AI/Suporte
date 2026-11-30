@@ -38,6 +38,34 @@ formulário antes de publicá-lo para verificar a mensagem de confirmação e os
 arquivos oferecidos. Se o formulário redirecionar o visitante para outra página
 após o envio, a tela de confirmação com os anexos não será exibida.
 
+### Tags por resposta
+
+Na aba **Após o envio** de um formulário, o card **Adicionar tags** aplica
+**tags para todos** que enviam o formulário e também **tags por resposta**:
+
+1. Ligue **Adicionar tags**.
+2. Em **Tags por resposta**, escolha um campo de múltipla escolha (por exemplo,
+   "Interesse").
+3. Para cada opção, escolha as tags que quem escolher aquela opção deve receber.
+   Use **Adicionar outro campo** para mapear mais campos.
+
+Exemplo: quem responder "Implante" recebe as tags "Implante" e "Quente"; quem
+responder "Clareamento" recebe "Estética"; quem responder "Outro" não recebe
+tag de resposta. Todos continuam recebendo as tags para todos.
+
+- Campos do tipo caixa de marcar aparecem com uma única linha, **Marcado**: quem
+  marcar a caixa recebe as tags escolhidas.
+- Só aparecem tags já cadastradas. Para criar uma tag nova, use
+  [Tags](./tags.md).
+- Se uma opção mapeada for removida do formulário, ela sai do mapeamento ao
+  salvar e o painel avisa você.
+- Responder de novo com outra opção não remove as tags recebidas antes.
+- As tags adicionadas por resposta disparam as automações de "Tag adicionada".
+
+O mesmo painel aparece no passo de ações do mapeamento de
+[Facebook Lead Ads](../facebook-lead-ads.md), usando as opções das perguntas de
+múltipla escolha do formulário do Facebook.
+
 ## Listas de rastreamento
 
 As listas de rastreamento permitem agrupar contatos a partir do comportamento
