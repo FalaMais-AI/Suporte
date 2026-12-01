@@ -47,6 +47,15 @@ indisponível para que você escolha outra origem. Sem uma escolha explícita, o
 sistema continua procurando automaticamente os dados básicos que o formulário
 fornece.
 
+### Tags por resposta
+
+Nas ações do mapeamento, o card **Adicionar tags** também tem a seção **Tags
+por resposta**: escolha uma pergunta de múltipla escolha do formulário e, para
+cada opção, as tags que quem a escolher deve receber. Se o lead marcar mais de
+uma opção, recebe as tags de todas elas. Se as opções do formulário não puderem
+ser lidas na Meta naquele momento, o mapeamento salvo é mantido. Detalhes em
+[Hub de Conversão](./configuracao/conversao.md#tags-por-resposta).
+
 ## Como o lead é tratado
 
 - O telefone é o principal identificador: se o número já existe nos seus
